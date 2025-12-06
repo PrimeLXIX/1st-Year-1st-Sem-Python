@@ -1,0 +1,9 @@
+word1 = "Hello"
+word2 = "hello"
+word3 = 12
+word1 == word2
+word1 > word2
+word1 < word3
+word1 != word3
+word2 >= word3
+word1 <= word3

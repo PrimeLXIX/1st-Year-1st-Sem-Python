@@ -1,0 +1,13 @@
+print(" *** Number Fun ***")
+number = int(input("Enter a 3-digit number : "))
+print()
+print(f"You have entered     => {number}")
+print(f"Square               => {number**2:,}")
+print(f"25% 3 decimal places => {number*0.25:.3f}%")
+number = str(number)
+print(f"Flipping             => {number[::-1]}")
+x = number
+x = int(x)
+print(f"Hexadecimal          => {x:x} or {x:X}")
+print(f"Binary               => {x:b}")
+print(f"Binary right 8-digit => {x//16**1%16:04b} {x%16:04b}")

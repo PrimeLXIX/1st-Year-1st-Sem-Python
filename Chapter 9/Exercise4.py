@@ -1,0 +1,10 @@
+d = {}
+d['apple'] = 25
+d['mango'] = 70
+d['papaya'] = 37
+d['orange'] = 30
+print(f"d = {d}")
+print(f"d['apple'] = {d['apple']}")
+print(f"d['mango'] = {d['mango']}")
+print(f"d['papaya'] = {d['papaya']}")
+print(f"d['orange'] = {d['orange']}")

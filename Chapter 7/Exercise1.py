@@ -1,0 +1,7 @@
+print("Hello\nworld")
+print("Name\tAge\tCountry")
+print("Alice\t25\tUSA")
+print("Bob\t30\tCanada")
+print("He said, \'I\'ll be back.\'")
+print("She said, \"I'm leaving now.\'")
+print("This is a backslash: \\")
